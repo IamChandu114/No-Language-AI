@@ -1,0 +1,7 @@
+torch
+torchvision
+librosa
+numpy
+pillow
+streamlit==1.31.1
+matplotlib
